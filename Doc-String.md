@@ -1,0 +1,1 @@
+In order to explicit functions of the code, a grammar shall be use to use comments as documentation 
