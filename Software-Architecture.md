@@ -1,3 +1,7 @@
+## flow architecture of the app
+
+![image](https://github.com/couderbe/Sim_Replay/assets/70839782/3dc4b7e8-2475-4133-8a28-e788ab165dca)
+
 ## Threads interactions during a record
 
 ```mermaid
