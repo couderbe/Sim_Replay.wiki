@@ -2,6 +2,15 @@
 
 ![image](https://github.com/couderbe/Sim_Replay/assets/70839782/49a87d4e-ecf3-4719-baf4-c7b1056bedcc)
 
+### training and import flow for flight model (WIP)
+
+![image](https://github.com/couderbe/Sim_Replay/assets/70839782/c800ea91-8e29-4d16-b034-1cea20d35e57)
+
+### override of MSFS flight model flow (WIP)
+
+![image](https://github.com/couderbe/Sim_Replay/assets/70839782/328c6fc9-7e3e-4678-a105-1db8f2206805)
+
+
 ## Threads interactions during a record
 
 ```mermaid
