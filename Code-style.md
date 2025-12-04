@@ -1,4 +1,4 @@
-## Namming
+## Naming
 
 The common syntax of python is used to name variables, functions and methods.
 
@@ -16,6 +16,11 @@ QT uses *camel case* for the name of the methods
 myQtMethod() # a QT method
 
 ```
+
+## Formatter
+
+For python files, the **Black** is used with default configuration.
+See: [https://black.readthedocs.io/en/stable/](https://black.readthedocs.io/en/stable/)
 
 ## Doc String
 
